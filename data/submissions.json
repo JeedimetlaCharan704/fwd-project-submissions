@@ -12,7 +12,9 @@
     "abstractText": "A high-performance interactive web terminal built with HTML5, WebGL 3D canvas, Tailwind CSS, Vercel Serverless Functions, and Web3 RPC providers, enabling real-time multi-agent execution (IntentParser, MarketSentinel, InvariantAuditor, TxSynthesizer) and decentralized state verification on Base Sepolia Layer-2.",
     "projectLink": "https://aegis-terminal-vercel.vercel.app",
     "githubLink": "https://github.com/JeedimetlaCharan704/aegispilot-terminal",
-    "fileUrl": "https://github.com/JeedimetlaCharan704/aegispilot-terminal/raw/main/AEGISPILOT_FWD_PROJECT_PRESENTATION.pptx",
-    "fileName": "AEGISPILOT_FWD_PROJECT_PRESENTATION.pptx"
+    "fileUrl": "https://github.com/JeedimetlaCharan704/fwd-project-submissions/raw/main/uploads/FWD_PROJECT_REPORT_FINAL.pdf",
+    "fileName": "FWD_PROJECT_REPORT_FINAL.pdf",
+    "docxName": "FWD_PROJECT_REPORT_FINAL.docx",
+    "docxUrl": "https://github.com/JeedimetlaCharan704/fwd-project-submissions/raw/main/uploads/FWD_PROJECT_REPORT_FINAL.docx"
   }
 ]
