@@ -4,15 +4,15 @@
     "submittedAt": "2026-11-26T12:00:00.000Z",
     "studentName": "Jeedimetla Charan",
     "rollNo": "241U1R3026",
-    "branch": "CSE-DS",
+    "branch": "CSE-DS (LG09)",
     "phone": "9876543210",
     "teamMembers": "Rakesh Jakkula (214U1R3020)",
     "projectTitle": "AegisPilot: Autonomous Multi-Agent Intent-to-Execution Terminal with Invariant Guardrails on Base Sepolia",
-    "domain": "Full-Stack Web Development (FWD) + WebGL + Web3",
-    "abstractText": "A high-performance interactive web terminal built with HTML5, WebGL, Tailwind CSS, Vercel Serverless Functions, and Web3 RPC providers, enabling real-time multi-agent execution and decentralized state verification with sub-second latency.",
+    "domain": "Full-Stack Web Development (FWD) + WebGL Canvas + Vercel Edge Serverless",
+    "abstractText": "A high-performance interactive web terminal built with HTML5, WebGL 3D canvas, Tailwind CSS, Vercel Serverless Functions, and Web3 RPC providers, enabling real-time multi-agent execution (IntentParser, MarketSentinel, InvariantAuditor, TxSynthesizer) and decentralized state verification on Base Sepolia Layer-2.",
     "projectLink": "https://aegis-terminal-vercel.vercel.app",
     "githubLink": "https://github.com/JeedimetlaCharan704/aegispilot-terminal",
-    "fileUrl": "https://github.com/JeedimetlaCharan704/aegispilot-terminal/raw/main/AEGISPILOT_FWD_PROJECT_PRESENTATION.html",
-    "fileName": "AEGISPILOT_FWD_PROJECT_PRESENTATION.html"
+    "fileUrl": "https://github.com/JeedimetlaCharan704/aegispilot-terminal/raw/main/AEGISPILOT_FWD_PROJECT_PRESENTATION.pptx",
+    "fileName": "AEGISPILOT_FWD_PROJECT_PRESENTATION.pptx"
   }
 ]
