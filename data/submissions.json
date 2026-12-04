@@ -4,15 +4,18 @@
     "submittedAt": "2026-11-26T12:00:00.000Z",
     "studentName": "Jeedimetla Charan",
     "rollNo": "241U1R3026",
-    "branch": "CSE-DS (LG09)",
+    "branch": "CSE-DS",
     "phone": "9876543210",
     "teamMembers": "Rakesh Jakkula (214U1R3020)",
     "projectTitle": "AegisPilot: Autonomous Multi-Agent Intent-to-Execution Terminal with Invariant Guardrails on Base Sepolia",
-    "domain": "Full-Stack Web Development (FWD) + WebGL Canvas + Vercel Edge Serverless",
-    "abstractText": "A high-performance interactive web terminal built with HTML5, WebGL 3D canvas, Tailwind CSS, Vercel Serverless Functions, and Web3 RPC providers, enabling real-time multi-agent execution (IntentParser, MarketSentinel, InvariantAuditor, TxSynthesizer) and decentralized state verification on Base Sepolia Layer-2.",
+    "domain": "Next.js 15 App Router + React 19 + SSE + Viem EIP-712 + FastAPI",
+    "abstractText": "A production Full-Stack Web Development (FWD) execution terminal built with Next.js 15 App Router, React 19, TypeScript, Tailwind CSS, Recharts, Viem, and FastAPI. Streams a 4-stage multi-agent reasoning loop (IntentParser via Grok 120B, MarketSentinel, InvariantAuditor, TxSynthesizer) over Server-Sent Events (SSE) at 78 ms TTFB, enforcing a 150 bps hard slippage cap, <10% pool liquidity drain guard, router whitelist, and anti-replay nonces via InvariantGuard.sol on Base Sepolia.",
     "projectLink": "https://frontend-ruddy-five-1nndrqkwfl.vercel.app/",
     "githubLink": "https://github.com/JeedimetlaCharan704/aegispilot-terminal",
-    "fileUrl": "https://github.com/JeedimetlaCharan704/fwd-project-submissions/raw/main/uploads/FWD_PROJECT_REPORT_FINAL.pdf",
-    "fileName": "FWD_PROJECT_REPORT_FINAL.pdf"
+    "fileUrl": "https://github.com/JeedimetlaCharan704/fwd-project-submissions/raw/main/uploads/AEGISPILOT_FWD_PROJECT_REPORT.pdf",
+    "fileName": "AEGISPILOT_FWD_PROJECT_REPORT.pdf",
+    "lgNumber": "LG 09",
+    "docxUrl": "https://github.com/JeedimetlaCharan704/fwd-project-submissions/raw/main/uploads/AEGISPILOT_FWD_PROJECT_REPORT.docx",
+    "docxName": "AEGISPILOT_FWD_PROJECT_REPORT.docx"
   }
 ]
